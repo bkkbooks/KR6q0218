@@ -1,0 +1,261 @@
+canonical_identifier: bkk:krp/KR6q0218/v1
+canonical_location: https://kanripo.org/bkk/KR6q0218/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 學佛考訓
+  identifiers:
+    alt_id:
+    - J34nB295
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J34/J34nB295.xml
+    old_id: J34nB295
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0218_000.yaml, hash: 'sha256:30088206930f0be000d02916322a467d2de093e8f341ef2703b12860250abec0'}
+  - {seq: 1, filename: KR6q0218_001.yaml, hash: 'sha256:b7164f7c34f28c55cde0ce19b1838e79f2ca67fb6a690194d75c34b950c44e77'}
+  - {seq: 2, filename: KR6q0218_002.yaml, hash: 'sha256:99cfe9e74b18f946e0674fd355af4de2d8af6c9cc96e386d1c7df0bde9652bb2'}
+  - {seq: 3, filename: KR6q0218_003.yaml, hash: 'sha256:a73da2172aa73e1c57871d98738d2e96ee766ed52b6420c4f6f58d65220277b7'}
+  - {seq: 4, filename: KR6q0218_004.yaml, hash: 'sha256:d92e708030ed7182b3edf4e630f64a3ce5689156616c7f7b84f91c23cabb32de'}
+  - {seq: 5, filename: KR6q0218_005.yaml, hash: 'sha256:f906043f640c9a44d4de0ee0af9ccba02ada362e0ec0768cf3338ea1757e5134'}
+  - {seq: 6, filename: KR6q0218_006.yaml, hash: 'sha256:a579f8d2a04f18e9133f06b8081faadd1917b9a898ee53268e90ee5ee14db5af'}
+  - {seq: 7, filename: KR6q0218_007.yaml, hash: 'sha256:4a1561fe30ea1aabb365ea62aa368f9cf0d9c256d0f09e2e911744ff527a48dd'}
+  - {seq: 8, filename: KR6q0218_008.yaml, hash: 'sha256:ebcc6f33b57c8a3c759ba3914069789ed5f6e89d0afbd5128a5ca2c4266e42fd'}
+  - {seq: 9, filename: KR6q0218_009.yaml, hash: 'sha256:6aeb0885037677b513c5399ce8195fe566f1dbaf76f1e25591c641a754dc3825'}
+  - {seq: 10, filename: KR6q0218_010.yaml, hash: 'sha256:409ac1a724273f880472f0ec4800a18cd726410115c8b69d0f2adf593b599e34'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0218_000.markers.yaml, hash: 'sha256:dfeb041dd17fb6658e54d9e728ad706b9a7949fd4ccf1b20e8fd1b935595646f'}
+  - {seq: 1, role: markers, filename: assets/KR6q0218_001.markers.yaml, hash: 'sha256:f411910ee2d22e1361991776b19a0722228ad85c38e7a77ec7cc2ffa98ec4264'}
+  - {seq: 2, role: markers, filename: assets/KR6q0218_002.markers.yaml, hash: 'sha256:292f97a506f9716b37b3aaa6bd61abf5de1e4a070d4cd63a962c681d99ea62ef'}
+  - {seq: 3, role: markers, filename: assets/KR6q0218_003.markers.yaml, hash: 'sha256:5cf393004e45f5ddd31285e8f78b267d32eb0ef5da21fdae2e0da1f2c378b420'}
+  - {seq: 4, role: markers, filename: assets/KR6q0218_004.markers.yaml, hash: 'sha256:766484e98c2764d6f69d3a073554dfddb88e2d431129647e61dc2504751b2a88'}
+  - {seq: 5, role: markers, filename: assets/KR6q0218_005.markers.yaml, hash: 'sha256:dd47d8fa08f1b9d3367602eb8df563629d43a46a4184698e6eafce0c8f319980'}
+  - {seq: 6, role: markers, filename: assets/KR6q0218_006.markers.yaml, hash: 'sha256:d6102f62913dcaede1dc84a261826d60e3616c70c4bc05e8894be357efa5bdfb'}
+  - {seq: 7, role: markers, filename: assets/KR6q0218_007.markers.yaml, hash: 'sha256:54ca0c88ae9a4d053c174cb23934b363f22e69ef8ba4e8089758ae2727fe6f12'}
+  - {seq: 8, role: markers, filename: assets/KR6q0218_008.markers.yaml, hash: 'sha256:95f359ad59b1fb7487526b5f260c39f0eeec6dfe1118cde5d58b6e95b0977b10'}
+  - {seq: 9, role: markers, filename: assets/KR6q0218_009.markers.yaml, hash: 'sha256:24d1a892318998880df8f457b72a2c9278560b84a784259a145f1b1e98c49cee'}
+  - {seq: 10, role: markers, filename: assets/KR6q0218_010.markers.yaml, hash: 'sha256:a9222c1f9c977db0d83995da453ac8e85a20da83997d868bdb5b4f799d567208'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0218_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0218_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 3776
+  label: 學佛考訓卷一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0218_J_001-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 梵述
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0218_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 6541
+  label: 學佛考訓卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0218_J_002-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 燈餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0218_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 2843
+  label: 學佛考訓卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0218_J_003-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 華雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0218_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 2383
+  label: 學佛考訓卷四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0218_J_004-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 蓮宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0218_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 2720
+  label: 學佛考訓卷五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0218_J_005-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 慈航
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0218_J_006-juan-start
+    span:
+    - body
+    - 0
+    - 3718
+  label: 學佛考訓卷六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0218_J_006-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 世辟
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0218_J_007-juan-start
+    span:
+    - body
+    - 0
+    - 4176
+  label: 學佛考訓卷七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0218_J_007-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 儒流
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0218_J_008-juan-start
+    span:
+    - body
+    - 0
+    - 2833
+  label: 學佛考訓卷八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0218_J_008-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 慧業
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6q0218_J_009-juan-start
+    span:
+    - body
+    - 0
+    - 3187
+  label: 學佛考訓卷九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6q0218_J_009-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 玉卮
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6q0218_J_010-juan-start
+    span:
+    - body
+    - 0
+    - 3653
+  label: 學佛考訓卷十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6q0218_J_010-mulu-1
+    span:
+    - body
+    - 18
+    - 18
+  label: 稗乘
+  type: mulu
+  level: 1
+hash: sha256:505e98325231c175c4354fcda37564f5a04d7be971da99943ac3bb6475f56d4b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
