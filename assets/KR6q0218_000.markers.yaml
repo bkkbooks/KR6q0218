@@ -21,8 +21,6 @@ markers:
   - {type: punctuation, offset: 55, content: ，, id: KR6q0218_J_000-bkkpn10}
   - {type: punctuation, offset: 64, content: ，, id: KR6q0218_J_000-bkkpn11}
   - {type: line-break, offset: 65, content: '', id: KR6q0218_J_000-0001a05, ed: J, 'n': 0001a05}
-  - {type: substitution, offset: 65, original: 闇, replacement: 暗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1354}}
-  - {type: substitution, offset: 67, original: 綠, replacement: 緑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4558}}
   - {type: punctuation, offset: 73, content: 。, id: KR6q0218_J_000-bkkpn12}
   - {type: punctuation, offset: 77, content: ，, id: KR6q0218_J_000-bkkpn13}
   - {type: punctuation, offset: 81, content: ，, id: KR6q0218_J_000-bkkpn14}
@@ -83,4 +81,4 @@ markers:
   - {type: line-break, offset: 212, content: '', id: KR6q0218_J_000-0001b01, ed: J, 'n': 0001b01}
   body: []
   back: []
-hash: sha256:dfeb041dd17fb6658e54d9e728ad706b9a7949fd4ccf1b20e8fd1b935595646f
+hash: sha256:0aadc4694f431d60a1b2a29c118b9eb182e22fdc8cfbf4c42759e63d6f7b6c4b
