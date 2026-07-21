@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0218/j/v1/juan/0
 seq: 0
-front:
+body:
   text: 學佛考訓序讀書難讀佛書尤難不博通不旁覽遂呶呶于是非得失之間蓋鮮有合也俍亭和尚于學無不窺著書滿家已卓卓自命矣雖然猶有慮今所稱禪學者皆暗於緑字赤文者也經生之家守其師説又不習禪典奈何於是取三古以來百世而上華梵語言及其行事探逸集微判為十部碎金積玉一無所遺大要足以贊空王延慧命扶庶類正人倫一覽之間儒佛畢備矣俍和尚之心何其廣且大也息波道人見而善之充厥篇章更為詮次用投貝葉之林將補貫華之義余歡喜踊躍敬題其首康熙九年佛誕日禹航同學弟嚴沆拜書
   hash: sha256:e54487988edae7245284d393c8d08f471ff882304631f18018836a26b296ec3a
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6q0218_J_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 學佛考訓
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J34/J34nB295.xml
     old_id: J34nB295
-hash: sha256:53fe0d9997c2e217759fac0f2a7fdeff01dc197e5830cf6f1e40fde53187e5a3
+hash: sha256:b863940e38720d8606f2269174dd96d9d65d54efe3c2a42e32974563602c278f
